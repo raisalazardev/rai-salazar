@@ -2,702 +2,750 @@
 <html lang="pt-BR" data-theme="dark">
   <head>
     <meta charset="utf-8" />
+    <script>
+      try {
+        var t = localStorage.getItem("tema");
+        if (t === "light" || t === "dark")
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Raí Salazar | Landing pages, robôs de WhatsApp e sistemas</title>
+    <meta name="theme-color" content="#12061f" />
     <meta
       name="description"
-      content="Desenvolvedor full-stack com atendimento online para todo o Brasil. Landing pages, sites, robôs de atendimento no WhatsApp, CRM e sistemas web."
+      content="Raí Salazar desenvolve sites, sistemas e soluções de dados sob medida para negócios que querem crescer com mais clareza e eficiência."
     />
-    <link rel="canonical" href="https://www.raisalazar.com.br/" />
+    <link rel="canonical" href="https://raisalazar.com.br/" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://raisalazar.com.br/" />
     <meta
       property="og:title"
-      content="Raí Salazar | Sites, robôs de WhatsApp e sistemas"
+      content="Raí Salazar — Software que move negócios"
     />
     <meta
       property="og:description"
-      content="Site, robô de WhatsApp e sistema para o seu negócio vender mais e atender melhor."
+      content="Desenvolvimento full stack, dados e automação para transformar boas ideias em ferramentas de negócio."
     />
-    <meta property="og:url" content="https://www.raisalazar.com.br/" />
-    <meta
-      property="og:image"
-      content="https://www.raisalazar.com.br/assets/rai-og.jpg"
-    />
-    <meta name="theme-color" content="#0e1513" media="(prefers-color-scheme: dark)" />
-<meta name="theme-color" content="#e6f2ea" media="(prefers-color-scheme: light)" />
-    <link rel="icon" href="assets/favicon.png" />
+    <title>Raí Salazar — Software que move negócios</title>
+    <link rel="icon" href="favicon.png" type="image/png" sizes="128x128" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script>
-      try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("tema") ||
-          (matchMedia("(prefers-color-scheme: light)").matches
-            ? "light"
-            : "dark");
-      } catch (e) {}
-    </script>
-    <link rel="stylesheet" href="./css/styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Raí Salazar",
-        "url": "https://www.raisalazar.com.br/",
-        "description": "Landing pages, sites, robôs de WhatsApp, CRM e sistemas web sob medida.",
-        "areaServed": { "@type": "Country", "name": "Brasil" },
-        "sameAs": [
-          "https://instagram.com/euraisalazar",
-          "https://github.com/raisalazardev",
-          "https://linkedin.com/in/raisalazar"
-        ]
-      }
-    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-        <svg width="0" height="0" style="position: absolute" aria-hidden="true"></svg>
-      <symbol id="rel" viewBox="0 0 24 24">
-        <circle
-          cx="12"
-          cy="12"
-          r="9"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-        />
-        <path
-          d="M12 7v5l3 2"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-        />
-      </symbol>
-    </svg>
-    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-    <header class="top">
-      <a class="brand" href="#inicio" aria-label="Raí Salazar"
-        ><img
-          class="logo logo-claro"
-          src="assets/logo-rs-black.png"
-          alt=""
-          width="70"
-          height="30"
-        /><img
-          class="logo logo-escuro"
-          src="assets/logo-rs-white.png"
-          alt=""
-          width="70"
-          height="30"
-        /><strong>Raí Salazar</strong></a
-      >
-      <nav aria-label="Principal">
-        <ul>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#processo">Processo</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#planos">Planos</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-      </nav>
-      <div class="tools">
-        <button
-          id="tema"
-          class="icon"
-          type="button"
-          aria-label="Alternar entre modo claro e escuro"
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header" id="topo">
+      <div class="header-inner shell">
+        <a
+          class="wordmark logo-wordmark"
+          href="#"
+          aria-label="Raí Salazar, início"
+          ><img
+            class="brand-logo logo-on-dark"
+            src="assets/clear-logo.webp"
+            alt="Monograma da marca Raí Salazar"
+          /><img
+            class="brand-logo logo-on-light"
+            src="assets/dark-logo.webp"
+            alt="Monograma da marca Raí Salazar"
+          /><span class="wordmark-copy"
+            ><strong>RAÍ SALAZAR</strong
+            ><small>SOFTWARE · DADOS · AUTOMAÇÃO</small></span
+          ></a
         >
-          <span aria-hidden="true">◐</span>
+        <nav class="desktop-nav" aria-label="Navegação principal">
+          <a href="#">Início</a>
+          <details class="nav-solutions">
+            <summary>Soluções <span aria-hidden="true">···</span></summary>
+            <div class="nav-popover">
+              <a href="#solucoes">Landing pages &amp; sites</a
+              ><a href="#solucoes">Sistemas sob medida</a
+              ><a href="#solucoes">Plataformas empresariais</a
+              ><a href="#solucoes">Dados, IA &amp; automação</a>
+            </div>
+          </details>
+          <a href="#projetos">Projetos</a><a href="#sobre">Sobre</a
+          ><a href="#faq">Perguntas</a><a href="#contato">Contato</a>
+        </nav>
+        <div class="header-tools">
+          <button
+            class="theme-toggle"
+            type="button"
+            id="theme-toggle"
+            aria-label="Ativar tema claro"
+            title="Ativar tema claro"
+          >
+            <span aria-hidden="true">☼</span></button
+          ><a class="header-cta" href="#contact-form"
+            >Solicitar proposta <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span><span></span>
         </button>
-        <a class="btn sm" href="#contato">Pedir orçamento</a>
       </div>
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Navegação móvel"
+        hidden
+      >
+        <a href="#">Início</a
+        ><a href="#solucoes">Soluções · Landing pages, sites e sistemas</a
+        ><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a
+        ><a href="#faq">Perguntas</a><a href="#contato">Contato</a
+        ><a class="mobile-proposal" href="#contact-form"
+          >Solicitar proposta ↗</a
+        >
+      </nav>
     </header>
 
     <main id="conteudo">
-      <section class="wrap hero" id="inicio" aria-labelledby="t-hero">
-        <div>
-          <p class="status">
-            <span aria-hidden="true"></span
-            ><span>Disponível para novos projetos</span>
-          </p>
-          <h1 id="t-hero">
-            Site, robô de WhatsApp e sistema para o seu negócio vender mais e
-            atender melhor.
-          </h1>
-          <p class="lead">
-            Da padaria do bairro à empresa em crescimento, você fala direto
-            comigo, da primeira conversa até o projeto no ar.
-          </p>
-        </div>
-        <figure class="foto">
-          <img
-            src="assets/rai.webp"
-            alt="Raí Salazar, desenvolvedor web"
-            width="800"
-            height="852"
-            fetchpriority="high"
-          />
-          <figcaption>
-            <strong>Raí Salazar</strong><span>Desenvolvedor web</span>
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="wrap" id="servicos" aria-labelledby="t-serv">
-        <h2 id="t-serv">Serviços</h2>
-        <p class="sub">
-          Comece por um e contrate os outros quando o negócio pedir.
-        </p>
-        <ul class="cards">
-          <li>
-            <h3>Landing pages</h3>
-            <p>
-              Página rápida, feita para o visitante chamar você no WhatsApp.
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <div class="hero-wash" aria-hidden="true"></div>
+        <div class="hero-layout shell">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot"></span> SOFTWARE · DADOS · AUTOMAÇÃO
             </p>
-          </li>
-          <li>
-            <h3>Sites institucionais</h3>
-            <p>Presença profissional com serviços, localização e contato.</p>
-          </li>
-          <li>
-            <h3>Robôs de WhatsApp</h3>
-            <p>Respondem dúvidas, agendam e encaminham para você.</p>
-          </li>
-          <li>
-            <h3>Sistemas web e dashboards</h3>
-            <p>Painéis para controlar agenda, pedidos, estoque e números.</p>
-          </li>
-          <li>
-            <h3>CRM</h3>
-            <p>
-              Cadastro de clientes, histórico e funil de vendas num só lugar.
+            <p class="intro-label">OLÁ, EU SOU</p>
+            <h1 id="hero-title">Raí<br /><span>Salazar.</span></h1>
+            <p class="hero-role">
+              Desenvolvedor <span>full stack</span> com visão de dados.
             </p>
-          </li>
-          <li>
-            <h3>Automações com IA</h3>
-            <p>Atendimento e rotinas que aprendem o jeito do seu negócio.</p>
-          </li>
-          <li>
-            <h3>SaaS por assinatura</h3>
-            <p>Produto digital completo, cobrado por mensalidade.</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="wrap" id="processo" aria-labelledby="t-proc">
-        <h2 id="t-proc">Como funciona</h2>
-        <ol class="steps">
-          <li>
-            <h3>Conversa</h3>
-            <p>Você me conta o negócio e o que quer resolver.</p>
-          </li>
-          <li>
-            <h3>Proposta</h3>
-            <p>Valor, prazo e contrato digital definidos antes de começar.</p>
-          </li>
-          <li>
-            <h3>Construção</h3>
-            <p>Eu desenvolvo e te mostro funcionando antes de publicar.</p>
-          </li>
-          <li>
-            <h3>No ar</h3>
-            <p>Publico o projeto e passo a cuidar da manutenção mensal.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section class="wrap" id="projetos" aria-labelledby="t-proj">
-        <h2 id="t-proj">Projetos</h2>
-        <p class="sub">Sites e sistemas no ar. O próximo pode ser o seu.</p>
-
-        <div class="cards projetos">
-          <article>
-            <a
-              class="thumb"
-              href="https://www.xfamilia.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Abrir o site X Família (abre em nova aba)"
-            >
-              <img
-                src="./assets/projetos/x-family.webp"
-                alt="Página inicial do site X Família"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-            </a>
-            <div class="info">
-              <h3>X Família</h3>
-              <p>
-                Hamburgueria: site completo com cardápio digital e pedido por
-                WhatsApp.
-              </p>
-              <ul class="tags">
-                <li>Cardápio digital</li>
-                <li>Pedido por WhatsApp</li>
-              </ul>
-              <a
-                class="btn ghost sm link"
-                href="https://www.xfamilia.com.br"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver o site X Família (abre em nova aba)"
-                >Ver site ↗</a
+            <p class="hero-description">
+              Crio experiências digitais e sistemas que deixam o trabalho mais
+              simples, as decisões mais claras e os negócios prontos para
+              evoluir.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#contato"
+                >Conte-me sua ideia <span aria-hidden="true">↗</span></a
+              >
+              <a class="text-link" href="#solucoes"
+                >Explorar soluções <span aria-hidden="true">↓</span></a
               >
             </div>
-          </article>
-
-          <article class="vazio">
-            <img
-              class="logo logo-claro"
-              src="assets/logo-rs-black.png"
-              alt=""
-              width="70"
-              height="30"
-            />
-            <img
-              class="logo logo-escuro"
-              src="assets/logo-rs-white.png"
-              alt=""
-              width="70"
-              height="30"
-            />
-            <h3>Próximo projeto</h3>
-            <p>Aguardando novos projetos. O seu negócio pode estar aqui.</p>
-            <a class="btn ghost sm" href="#contato">Quero o meu</a>
-          </article>
-
-          <article class="vazio">
-            <img
-              class="logo logo-claro"
-              src="assets/logo-rs-black.png"
-              alt=""
-              width="70"
-              height="30"
-            />
-            <img
-              class="logo logo-escuro"
-              src="assets/logo-rs-white.png"
-              alt=""
-              width="70"
-              height="30"
-            />
-            <h3>Próximo projeto</h3>
-            <p>Aguardando novos projetos. O seu negócio pode estar aqui.</p>
-            <a class="btn ghost sm" href="#contato">Quero o meu</a>
-          </article>
+            <div class="hero-proof">
+              <span class="proof-rule"></span
+              ><span>TECNOLOGIA COM PROPÓSITO.<br />EXECUÇÃO SEM RUÍDO.</span>
+            </div>
+          </div>
+          <div
+            class="hero-art"
+            aria-label="Painel gráfico sobre desenvolvimento de software e dados"
+          >
+            <div class="art-grid" aria-hidden="true"></div>
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+            <div class="art-stamp">
+              <span class="stamp-symbol">{ }</span
+              ><span>IDEIA<br />EM MOVIMENTO</span>
+            </div>
+            <div class="code-window">
+              <div class="window-top">
+                <div class="window-dots"><i></i><i></i><i></i></div>
+                <span>solucao.ts</span><span class="window-lock">●</span>
+              </div>
+              <div class="code-lines" aria-hidden="true">
+                <div>
+                  <em>01</em><span class="code-purple">const</span>
+                  <span class="code-green">ideia</span> =
+                  <span class="code-yellow">problema</span>;
+                </div>
+                <div><em>02</em></div>
+                <div>
+                  <em>03</em><span class="code-purple">function</span>
+                  <span class="code-blue">transformar</span>() {
+                </div>
+                <div>
+                  <em>04</em> &nbsp; <span class="code-green">dados</span>.<span
+                    class="code-blue"
+                    >entender</span
+                  >();
+                </div>
+                <div>
+                  <em>05</em> &nbsp;
+                  <span class="code-green">produto</span>.<span
+                    class="code-blue"
+                    >construir</span
+                  >();
+                </div>
+                <div>
+                  <em>06</em> &nbsp; <span class="code-purple">return</span>
+                  <span class="code-yellow">crescimento</span>;
+                </div>
+                <div><em>07</em>}</div>
+              </div>
+              <div class="window-foot">
+                <span><b></b> foco no que importa</span><span>● ONLINE</span>
+              </div>
+            </div>
+            <div class="data-card data-card-top">
+              <span class="mini-label">UMA BOA SOLUÇÃO</span
+              ><strong>Começa<br />com clareza.</strong
+              ><span class="mini-arrow">↗</span>
+            </div>
+            <div class="data-card data-card-bottom">
+              <span class="mini-label">MINHA ABORDAGEM</span>
+              <div class="skill-chip-row">
+                <span>WEB</span><span>DADOS</span><span>AUTOMAÇÃO</span>
+              </div>
+              <div class="signal-bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <span class="art-index" aria-hidden="true">RS — 01 / 04</span>
+          </div>
         </div>
+        <div class="hero-bottom shell">
+          <span>DO PRIMEIRO RASCUNHO AO PRÓXIMO NÍVEL.</span
+          ><span class="scroll-indicator"
+            >DESLIZE PARA EXPLORAR <b aria-hidden="true">↓</b></span
+          >
+        </div>
+      </section>
 
-        <!-- Galeria do portfólio (oculta): apague o atributo hidden quando entrar o primeiro item -->
-        <div id="galeria-projetos" hidden>
-          <h3 class="proj-tit">Mais projetos</h3>
-          <div class="galeria">
-            <figure class="galeria-item">
-              <img
-                src="assets/projetos/NOME-DO-ARQUIVO.webp"
-                alt="Site NOME DO PROJETO"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>NOME DO PROJETO</figcaption>
-            </figure>
+      <section class="intro-band" aria-label="Resumo profissional">
+        <div class="shell intro-band-inner">
+          <p>ESTRATÉGIA <i>×</i> CÓDIGO <i>×</i> DADOS</p>
+          <p class="band-note">
+            Soluções digitais pensadas para funcionar no mundo real.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="about section-pad"
+        id="sobre"
+        aria-labelledby="about-title"
+      >
+        <div class="shell about-layout">
+          <div class="section-kicker">
+            <span>01 / SOBRE</span><span class="kicker-line"></span>
+          </div>
+          <div class="about-copy">
+            <h2 id="about-title">
+              Tecnologia boa<br />é a que <span>resolve.</span>
+            </h2>
+            <p class="about-lede">
+              Sou Raí Salazar — desenvolvedor full stack formado em Ciência de
+              Dados e Análise e Desenvolvimento de Sistemas.
+            </p>
+            <p>
+              Uno engenharia e visão analítica para construir experiências
+              digitais e sistemas que resolvem problemas reais.
+            </p>
+            <p>
+              Invisto continuamente em aprendizado e trato cada projeto como um
+              serviço profissional: escopo definido, decisões técnicas
+              responsáveis e comunicação clara do início à entrega.
+            </p>
+            <div class="credentials">
+              <div>
+                <span class="credential-icon">01</span
+                ><span
+                  ><strong>Escopo definido</strong
+                  ><small
+                    >Entregas e condições alinhadas antes de iniciar</small
+                  ></span
+                >
+              </div>
+              <div>
+                <span class="credential-icon">02</span
+                ><span
+                  ><strong>Execução responsável</strong
+                  ><small
+                    >Qualidade, eficiência e comunicação direta</small
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+          <figure class="about-photo-card">
+            <img
+              src="assets/rai.webp"
+              alt="Foto do Raí Salazar"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+            <figcaption class="about-photo-caption">
+              <strong>Raí Salazar</strong
+              ><span>DESENVOLVEDOR FULL STACK · CIÊNCIA DE DADOS</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section
+        class="solutions section-pad"
+        id="solucoes"
+        aria-labelledby="solutions-title"
+      >
+        <div class="shell">
+          <div class="section-kicker">
+            <span>02 / COMO POSSO AJUDAR</span><span class="kicker-line"></span
+            ><span class="kicker-index">ESCOPO SOB MEDIDA</span>
+          </div>
+          <div class="solutions-heading">
+            <h2 id="solutions-title">
+              A solução certa<br />para <span>o próximo passo.</span>
+            </h2>
+            <p>
+              Cada projeto é diferente. Vamos conversar sobre seus objetivos e
+              definir juntos o escopo e a solução mais adequada.
+            </p>
+          </div>
+          <div class="service-list">
+            <article class="service-row service-featured">
+              <div class="service-no">01</div>
+              <div class="service-main">
+                <span class="service-tag">PRESENÇA DIGITAL · 1 PÁGINA</span>
+                <h3>Landing Page</h3>
+                <p>
+                  Uma página responsiva para apresentar um produto, serviço ou
+                  campanha com clareza.
+                </p>
+                <ul>
+                  <li>Estrutura para conversão</li>
+                  <li>Contato e formulário simples</li>
+                  <li>SEO básico e publicação inicial</li>
+                </ul>
+              </div>
+              <div class="service-price">
+                <span>POR PROJETO</span><strong>R$ 1.000–1.500</strong
+                ><small class="service-timeline"
+                  >ESTIMATIVA · 3–5 DIAS ÚTEIS</small
+                ><a href="#contato">Solicitar proposta <span>↗</span></a>
+              </div>
+            </article>
+            <article class="service-row">
+              <div class="service-no">02</div>
+              <div class="service-main">
+                <span class="service-tag"
+                  >PRESENÇA DIGITAL · ATÉ 5 PÁGINAS</span
+                >
+                <h3>Site institucional</h3>
+                <p>
+                  Uma presença digital mais completa para apresentar empresa,
+                  serviços e portfólio.
+                </p>
+                <ul>
+                  <li>Até 5 páginas ou seções principais</li>
+                  <li>Formulários e integrações alinhadas</li>
+                  <li>SEO básico e responsividade</li>
+                </ul>
+              </div>
+              <div class="service-price">
+                <span>POR PROJETO</span><strong>R$ 1.800–3.500</strong
+                ><small class="service-timeline"
+                  >ESTIMATIVA · 7–12 DIAS ÚTEIS</small
+                ><a href="#contato">Solicitar proposta <span>↗</span></a>
+              </div>
+            </article>
+            <article class="service-row">
+              <div class="service-no">03</div>
+              <div class="service-main">
+                <span class="service-tag">OPERAÇÕES · AUTOMAÇÃO</span>
+                <h3>Sistemas de gestão</h3>
+                <p>
+                  Software sob medida para organizar operações e melhorar o
+                  acompanhamento do negócio.
+                </p>
+                <ul>
+                  <li>CRM e gestão de clientes e vendas</li>
+                  <li>Dashboards e indicadores</li>
+                  <li>Relatórios e automações</li>
+                </ul>
+              </div>
+              <div class="service-price">
+                <span>FAIXA ORIENTATIVA</span><strong>R$ 8.000–15.000</strong
+                ><small class="service-timeline"
+                  >ESTIMATIVA · 15–25 DIAS ÚTEIS</small
+                ><a href="#contato">Mapear meu projeto <span>↗</span></a>
+              </div>
+            </article>
+            <article class="service-row">
+              <div class="service-no">04</div>
+              <div class="service-main">
+                <span class="service-tag">PRODUTOS DIGITAIS · ESCALA</span>
+                <h3>Plataformas &amp; software empresarial</h3>
+                <p>
+                  Produtos web modulares para operações, equipes e serviços em
+                  crescimento.
+                </p>
+                <ul>
+                  <li>Plataformas e sistemas modulares</li>
+                  <li>APIs, integrações e usuários</li>
+                  <li>Arquitetura orientada ao produto</li>
+                </ul>
+              </div>
+              <div class="service-price">
+                <span>FAIXA ORIENTATIVA</span><strong>R$ 20.000–40.000+</strong
+                ><small class="service-timeline"
+                  >ESTIMATIVA · 20–30 DIAS ÚTEIS OU MAIS</small
+                ><a href="#contato">Solicitar diagnóstico <span>↗</span></a>
+              </div>
+            </article>
+            <article class="service-row">
+              <div class="service-no">05</div>
+              <div class="service-main">
+                <span class="service-tag">DATA · IA · AUTOMAÇÃO</span>
+                <h3>Dados e automação</h3>
+                <p>
+                  Soluções de dados e inteligência aplicada, definidas conforme
+                  o desafio e as fontes disponíveis.
+                </p>
+                <ul>
+                  <li>Dashboards e Business Intelligence</li>
+                  <li>Engenharia e análise de dados</li>
+                  <li>IA e automação empresarial</li>
+                </ul>
+              </div>
+              <div class="service-price">
+                <span>ESCOPO PERSONALIZADO</span
+                ><strong class="price-consult">Sob consulta</strong
+                ><small class="service-timeline"
+                  >ESTIMATIVA · 10–20 DIAS ÚTEIS</small
+                ><a href="#contato">Explorar possibilidades <span>↗</span></a>
+              </div>
+            </article>
+            <article class="service-row service-option">
+              <div class="service-no">06</div>
+              <div class="service-main">
+                <span class="service-tag">OPCIONAL · APÓS A ENTREGA</span>
+                <h3>Manutenção mensal</h3>
+                <p>
+                  Acompanhamento de um site ou sistema em produção, contratado
+                  separadamente.
+                </p>
+                <ul>
+                  <li>Escopo e frequência alinhados por projeto</li>
+                  <li>Limites de suporte e ajustes definidos</li>
+                  <li>Possibilidade de evolução contínua</li>
+                </ul>
+              </div>
+              <div class="service-price">
+                <span>VALOR E ESCOPO DEFINIDOS EM PROPOSTA</span
+                ><strong class="price-consult">Sob consulta</strong
+                ><a href="#contato">Consultar manutenção <span>↗</span></a>
+              </div>
+            </article>
+          </div>
+          <p class="pricing-note">
+            <span aria-hidden="true">✦</span> Faixas e prazos são estimativas;
+            escopo, cronograma e valor final são definidos na proposta. O
+            desenvolvimento começa após aprovação, contrato e pagamento inicial
+            de 50%. Domínio, hospedagem, plataformas externas e integrações
+            pagas são detalhados separadamente.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="work section-pad"
+        id="projetos"
+        aria-labelledby="work-title"
+      >
+        <div class="shell">
+          <div class="section-kicker">
+            <span>03 / PROJETOS</span><span class="kicker-line"></span
+            ><span class="kicker-index">SELEÇÃO RECENTE</span>
+          </div>
+          <div class="work-heading">
+            <div>
+              <h2 id="work-title">Trabalho com<br /><span>intenção.</span></h2>
+            </div>
+            <p>
+              Projetos reais, do briefing à publicação: sites e sistemas feitos
+              para negócios de verdade.
+            </p>
+          </div>
+          <div class="project-grid" id="project-grid" aria-live="polite">
+            <noscript
+              ><p class="project-noscript">
+                Ative o JavaScript para ver os projetos.
+              </p></noscript
+            >
+          </div>
+          <div class="capability-strip">
+            <span>O QUE VOCÊ PODE ESPERAR</span>
+            <p><b>01</b> Entendimento do desafio</p>
+            <p><b>02</b> Escopo com transparência</p>
+            <p><b>03</b> Construção colaborativa</p>
+            <p><b>04</b> Próximos passos claros</p>
           </div>
         </div>
       </section>
 
-      <section class="wrap" id="planos" aria-labelledby="t-planos">
-        <h2 id="t-planos">Planos e preços</h2>
-        <p class="sub">
-          Valores iniciais. O orçamento final depende do que você precisa.
-        </p>
-        <div class="cards plans">
-          <article>
-            <h3>Presença</h3>
-            <p class="ideal">
-              <strong>Ideal para</strong> profissionais e comércios que querem
-              ser encontrados no Google e no Instagram, com uma página que passa
-              confiança.
+      <section class="faq section-pad" id="faq" aria-labelledby="faq-title">
+        <div class="shell">
+          <div class="section-kicker">
+            <span>04 / PERGUNTAS FREQUENTES</span
+            ><span class="kicker-line"></span>
+          </div>
+          <div class="faq-heading">
+            <h2 id="faq-title">Clareza antes<br /><span>de começar.</span></h2>
+            <p>
+              Escopo, investimento e condições são alinhados em proposta e
+              contrato antes do início.
             </p>
-            <p class="price">a partir de R$ 600</p>
-            <p>+ R$ 100/mês</p>
-            <ul>
-              <li>Página de apresentação (landing page)</li>
-              <li>Hospedagem inclusa</li>
-              <li>1 ajuste pequeno por mês</li>
-            </ul>
-            <p class="prazo">
-              <svg width="18" height="18" aria-hidden="true">
-                <use href="#rel" /></svg
-              >Prazo estimado: 5–7 dias úteis
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Quanto custa um projeto?</summary>
+              <p>
+                As faixas estão em Soluções: Landing Page de R$ 1.000 a R$
+                1.500; site institucional de R$ 1.800 a R$ 3.500; sistemas de
+                gestão de R$ 8.000 a R$ 15.000; e plataformas a partir de R$
+                20.000, conforme a complexidade. Dados, IA e automações são
+                avaliados sob consulta. Você recebe o escopo e a proposta antes
+                de começar.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Qual é o prazo de entrega?</summary>
+              <p>
+                Como estimativa inicial em dias úteis: Landing Page, 3 a 5 dias;
+                site institucional, 7 a 12 dias; sistemas de gestão, 15 a 25
+                dias; plataformas e software empresarial, 20 a 30 dias ou mais;
+                e projetos de dados, IA e automação, 10 a 20 dias. O prazo final
+                fica registrado na proposta e depende do escopo, das integrações
+                e do recebimento dos materiais necessários. A contagem começa
+                após a aprovação da proposta, o pagamento inicial de 50% e o
+                envio dos conteúdos. Mudanças de escopo podem alterar o
+                cronograma, sempre alinhadas antes de avançar.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Dá para começar por uma etapa menor?</summary>
+              <p>
+                Sim. Podemos priorizar uma primeira entrega e planejar evoluções
+                em etapas. Cada fase precisa ter escopo, prazo e investimento
+                acordados antes de ser iniciada.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Como funciona o pagamento?</summary>
+              <p>
+                Depois da aprovação da proposta e da assinatura do contrato, o
+                projeto começa somente após a confirmação do pagamento inicial
+                de 50% do investimento. Os 50% restantes são pagos na entrega,
+                antes da publicação, por Pix ou cartão. Forma, datas,
+                entregáveis e condições ficam registrados na proposta e no
+                contrato.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>O que um robô de atendimento pode fazer?</summary>
+              <p>
+                Quando fizer parte do escopo, pode responder dúvidas frequentes
+                sobre serviços, preços e horários e encaminhar a conversa para
+                você quando o cliente precisar de uma pessoa. Integrações e
+                eventuais custos de WhatsApp, IA ou outros serviços são
+                definidos antes da contratação.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>O que a manutenção mensal inclui?</summary>
+              <p>
+                Manutenção é opcional e contratada separadamente. A proposta
+                define valor, hospedagem, suporte e a quantidade de pequenos
+                ajustes incluídos; mudanças maiores, novas páginas ou funções
+                são orçadas à parte. Itens não usados não acumulam, salvo se o
+                contrato estabelecer outra regra.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Posso cancelar a manutenção?</summary>
+              <p>
+                O modelo proposto não exige fidelidade; o cancelamento é
+                solicitado com 30 dias de antecedência. Vigência, pagamentos
+                pendentes, entrega de arquivos e eventual migração ficam
+                descritos no contrato.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Quem paga domínio e hospedagem?</summary>
+              <p>
+                O domínio é registrado em seu nome e a renovação anual fica por
+                sua conta. Hospedagem, infraestrutura e serviços de terceiros
+                são discriminados na proposta; responsabilidades, acesso,
+                backups e migração são definidos no contrato.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>E se eu precisar de mais de cinco páginas?</summary>
+              <p>
+                O site institucional de referência inclui até cinco páginas ou
+                seções principais. Projetos maiores recebem escopo, prazo e
+                proposta próprios.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="contact section-pad"
+        id="contato"
+        aria-labelledby="contact-title"
+      >
+        <div class="contact-shape" aria-hidden="true"></div>
+        <div class="shell contact-layout">
+          <div class="contact-copy">
+            <div class="section-kicker">
+              <span>05 / CONTATO</span><span class="kicker-line"></span>
+            </div>
+            <p class="eyebrow contact-eyebrow">
+              <span class="status-dot"></span> DISPONÍVEL PARA NOVOS PROJETOS
             </p>
-            <a class="btn ghost" href="#contato" data-plano="presenca"
-              >Quero esse</a
+            <h2 id="contact-title">Vamos fazer<br /><span>acontecer?</span></h2>
+            <p>
+              Conte um pouco sobre o que você está construindo. Eu retorno para
+              entender o desafio e pensar nos próximos passos com você.
+            </p>
+            <a class="button button-lime" href="#contact-form"
+              >Conversar sobre seu projeto <span aria-hidden="true">↗</span></a
             >
-          </article>
-          <article>
-            <h3>Atendimento</h3>
-            <p class="ideal">
-              <strong>Ideal para</strong> quem recebe muitas mensagens e perde
-              cliente por demora: hamburgueria, barbearia, salão, consultório.
+            <p class="contact-footnote">
+              Proposta personalizada, sem compromisso.
             </p>
-            <p class="price">a partir de R$ 1.200</p>
-            <p>+ R$ 200/mês</p>
-            <ul>
-              <li>Robô de WhatsApp 24h</li>
-              <li>Respostas sobre serviços, preços e horários</li>
-              <li>Agendamento e lembrete</li>
-              <li>Saudação e mensagem de ausência</li>
-              <li>Encaminha para você quando o cliente pede</li>
-              <li>2 ajustes por mês</li>
-            </ul>
-            <p class="prazo">
-              <svg width="18" height="18" aria-hidden="true">
-                <use href="#rel" /></svg
-              >Prazo estimado: 5–10 dias úteis
-            </p>
-            <a class="btn ghost" href="#contato" data-plano="atendimento"
-              >Quero esse</a
-            >
-          </article>
-          <article class="hot">
-            <span class="selo">Melhor custo-benefício</span>
-            <h3>Presença + Atendimento</h3>
-            <p class="ideal">
-              <strong>Ideal para</strong> negócios que querem aparecer e atender
-              no mesmo lugar: o cliente acha a página e já é atendido no
-              WhatsApp.
-            </p>
-            <p class="de">Separados: <s>R$ 1.800</s></p>
-            <p class="price">a partir de R$ 1.500</p>
-            <p>+ R$ 300/mês</p>
-            <ul>
-              <li>Site e robô integrados</li>
-              <li>WhatsApp com mensagem pronta</li>
-              <li>Google Meu Negócio configurado</li>
-              <li>Relatório mensal simples</li>
-              <li>3 ajustes por mês e um só suporte</li>
-            </ul>
-            <p class="prazo">
-              <svg width="18" height="18" aria-hidden="true">
-                <use href="#rel" /></svg
-              >Prazo estimado: 7–12 dias úteis
-            </p>
-            <a class="btn" href="#contato" data-plano="combo">Quero esse</a>
-          </article>
-          <article>
-            <span class="selo neutro">Mais completo</span>
-            <h3>Sistema</h3>
-            <p class="ideal">
-              <strong>Ideal para</strong> lojas, clínicas e escolas que ainda
-              controlam clientes e vendas em caderno ou planilha.
-            </p>
-            <p class="price">a partir de R$ 5.000</p>
-            <p>+ R$ 400/mês</p>
-            <ul>
-              <li>Sistema sob medida para o seu processo</li>
-              <li>CRM ou dashboard, no celular e no computador</li>
-              <li>Login com níveis de acesso por usuário</li>
-              <li>Migração dos dados da planilha ou do caderno</li>
-              <li>Hospedagem, HTTPS e backup automático</li>
-              <li>Treinamento online para a sua equipe</li>
-              <li>Correção de erros e 4 ajustes por mês</li>
-            </ul>
-            <p class="prazo">
-              <svg width="18" height="18" aria-hidden="true">
-                <use href="#rel" /></svg
-              >Prazo estimado: 15–30 dias úteis, conforme a complexidade
-            </p>
-            <a class="btn ghost" href="#contato" data-plano="sistema"
-              >Quero esse</a
-            >
-          </article>
-        </div>
-        <p class="obs">
-          Os prazos começam a contar após a confirmação do projeto, o pagamento
-          inicial e o recebimento dos materiais e acessos necessários. Domínio
-          (taxa anual), custos de plataformas de terceiros (como WhatsApp
-          Business e inteligência artificial) e integrações, quando houver, são
-          combinados antes de fechar.
-        </p>
-        <p class="obs obs-extra">
-          Ajustes pequenos são trocas de texto, imagem, preço, horário ou
-          resposta do robô e, no Sistema, mudanças simples, como um campo novo
-          ou um filtro de relatório. Não acumulam para o mês seguinte. Mudanças
-          maiores são orçadas à parte.
-        </p>
-        <p class="obs obs-extra">
-          No Sistema, emissão de nota fiscal, pagamento online e aplicativo para
-          celular são orçados à parte.
-        </p>
-        <p class="obs obs-extra">
-          Precisa de um site institucional com várias páginas?
-          <a href="#contato">Peça um orçamento</a>.
-        </p>
-      </section>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-heading">
+              <span>UMA CONVERSA COMEÇA AQUI</span>
+            </div>
+            <input
+              type="text"
+              name="_honey"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+              style="
+                position: absolute;
+                left: -9999px;
+                width: 1px;
+                height: 1px;
+                opacity: 0;
+              "
+            />
 
-      <section class="wrap two" id="sobre" aria-labelledby="t-sobre">
-        <article>
-          <h2 id="t-sobre">Sobre</h2>
-          <p>
-            Sou <span class="dest">desenvolvedor full-stack</span>, cientista de
-            dados e analista de sistemas. Construo ferramentas digitais para
-            negócios de todos os tamanhos que querem vender mais e perder menos
-            tempo com tarefas repetidas.
-          </p>
-          <p>
-            Antes de qualquer código, eu entendo o seu negócio e o que você
-            precisa resolver.
-          </p>
-        </article>
-        <div>
-          <h3>Tecnologias</h3>
-          <ul class="tags">
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
-            <li>Node.js</li>
-            <li>Python</li>
-            <li>SQL</li>
-            <li>APIs REST</li>
-            <li>WhatsApp Business API</li>
-            <li>Análise de dados</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="wrap" id="diferenciais" aria-labelledby="t-dif">
-        <h2 id="t-dif">Por que trabalhar comigo</h2>
-        <p class="sub">Um desenvolvedor só, do começo ao fim.</p>
-        <ol class="steps">
-          <li>
-            <h3>Full-Stack</h3>
-            <p>
-              Site, robô e sistema com a mesma pessoa. Você não precisa juntar
-              vários prestadores.
-            </p>
-          </li>
-          <li>
-            <h3>Pragmático</h3>
-            <p>
-              A ferramenta certa para o seu negócio, sem complicar e sem cobrar
-              por recurso que você não vai usar.
-            </p>
-          </li>
-          <li>
-            <h3>Rápido</h3>
-            <p>
-              Da conversa ao ar em dias, não em meses, com ajustes até ficar do
-              jeito certo.
-            </p>
-          </li>
-          <li>
-            <h3>IA no produto</h3>
-            <p>
-              Um robô que atende, agenda e encaminha no WhatsApp, 24 horas,
-              dentro do seu negócio.
-            </p>
-          </li>
-        </ol>
-      </section>
-
-      <section class="wrap" id="faq" aria-labelledby="t-faq">
-        <h2 id="t-faq">Perguntas frequentes</h2>
-        <div class="faq">
-          <details>
-            <summary>Quanto custa?</summary>
-            <p>
-              Os valores iniciais estão em Planos. O preço final depende do que
-              você precisa e vem na proposta, antes de começar.
-            </p>
-          </details>
-          <details>
-            <summary>Dá para começar pequeno?</summary>
-            <p>
-              Dá. Você pode começar pela página e acrescentar o robô ou o
-              sistema depois.
-            </p>
-          </details>
-          <details>
-            <summary>O que o robô faz?</summary>
-            <p>
-              Ele responde dúvidas comuns, apresenta serviços e preços e chama
-              você quando o cliente quer falar com uma pessoa.
-            </p>
-          </details>
-          <details>
-            <summary>Como funciona o pagamento?</summary>
-            <p>
-              Entrada de 50% por Pix ou cartão para começar e os outros 50% na
-              entrega, antes de o projeto ir ao ar. Depois, a mensalidade de
-              manutenção. Tudo combinado em contrato antes de começar.
-            </p>
-          </details>
-          <details>
-            <summary>E depois que fica pronto?</summary>
-            <p>
-              A mensalidade cobre manutenção e pequenos ajustes, para o seu
-              projeto continuar funcionando e atualizado.
-            </p>
-          </details>
-          <details>
-            <summary>O que são os ajustes incluídos na mensalidade?</summary>
-            <p>
-              Cada plano inclui uma cota mensal de ajustes pequenos: 1 no
-              Presença, 2 no Atendimento e 3 no Presença + Atendimento. São
-              trocas de texto, imagem, preço, horário ou resposta do robô, e a
-              cota não acumula para o mês seguinte. Mudanças maiores, como novas
-              seções ou novas funções, são orçadas à parte, com valor e prazo
-              combinados antes. No Sistema, a mensalidade inclui a correção de
-              erros e 4 ajustes pequenos por mês.
-            </p>
-          </details>
-          <details>
-            <summary>Posso cancelar a mensalidade?</summary>
-            <p>
-              Pode, sem multa e sem fidelidade. Basta avisar com 30 dias de
-              antecedência e o serviço segue ativo até o fim do período já pago.
-              O valor de implantação cobre o desenvolvimento e não é devolvido
-              depois que o trabalho começa. Tudo isso fica descrito no contrato.
-            </p>
-          </details>
-          <details>
-            <summary>O domínio e a hospedagem ficam no meu nome?</summary>
-            <p>
-              O domínio (.com.br) é registrado no seu nome, com os seus dados, e
-              a taxa anual é paga por você. Eu cuido de toda a configuração. A
-              hospedagem fica na minha conta enquanto a mensalidade estiver
-              ativa, e, se você cancelar, eu entrego os arquivos do site e ajudo
-              na migração. O robô e o sistema funcionam na minha estrutura, e as
-              regras de entrega ficam no contrato.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section class="wrap two" id="contato" aria-labelledby="t-cont">
-        <div>
-          <h2 id="t-cont">Fale comigo</h2>
-          <p class="sub">
-            Conte mais sobre o seu projeto. Respondo em até 24h com um orçamento
-            sem compromisso. Você será levado ao WhatsApp com a mensagem pronta.
-          </p>
-        </div>
-        <form id="form">
-          <label
-            ><span>Nome</span
-            ><input name="nome" required pattern=".*\S.*" autocomplete="name"
-          /></label>
-          <label
-            ><span>Nome ou tipo do negócio</span
-            ><input
-              name="negocio"
+            <label for="name">Seu nome</label>
+            <input
+              id="name"
+              name="name"
+              autocomplete="name"
+              placeholder="Como posso te chamar?"
               required
-              pattern=".*\S.*"
-              placeholder="Ex.: salão, hamburgueria, clínica"
-          /></label>
-          <label
-            ><span>Plano</span
-            ><select name="plano" id="plano">
-              <option value="nd">Ainda não sei</option>
-              <option value="presenca">Presença</option>
-              <option value="atendimento">Atendimento</option>
-              <option value="combo">Presença + Atendimento</option>
-              <option value="sistema">Sistema</option>
-            </select></label
-          >
-          <label
-            ><span>Sobre o seu projeto (opcional)</span
+            />
+            <label for="email">E-mail para retorno</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="voce@empresa.com"
+              required
+            />
+            <label for="project">O que você precisa?</label
+            ><select id="project" name="project" required>
+              <option value="" disabled selected>Escolha uma opção</option>
+              <option>Landing Page ou site institucional</option>
+              <option>Sistema de gestão ou plataforma</option>
+              <option>Dados, IA ou automação</option>
+              <option>Manutenção ou evolução de projeto</option>
+              <option>Ainda estou explorando possibilidades</option>
+            </select>
+            <label for="message"
+              >Um pouco sobre o projeto
+              <span class="optional">(opcional)</span></label
             ><textarea
-              name="projeto"
+              id="message"
+              name="message"
               rows="3"
-              placeholder="Ex.: quero uma página com meu cardápio e um robô que anote pedidos..."
+              placeholder="Qual desafio você gostaria de resolver?"
             ></textarea>
-          </label>
-          <button class="btn" type="submit">Enviar pelo WhatsApp</button>
-        </form>
+            <button class="button button-lime form-submit" type="submit">
+              Enviar mensagem <span aria-hidden="true">↗</span>
+            </button>
+            <p class="form-privacy">
+              Ao enviar, seus dados são encaminhados ao meu e-mail e usados
+              apenas para responder ao seu contato.
+              <a href="privacidade.html">Política de Privacidade</a>.
+            </p>
+          </form>
+        </div>
       </section>
     </main>
-
-    <footer class="wrap foot">
-      <div class="foot-grid">
-        <div>
-          <strong class="brandtxt">Raí Salazar</strong>
-          <p>
-            Sites, robôs de WhatsApp e sistemas sob medida. Atendimento online
-            para negócios de qualquer tamanho.
-          </p>
-        </div>
-        <nav aria-label="Rodapé">
-          <h3>Navegação</h3>
-          <ul>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#projetos">Projetos</a></li>
-            <li><a href="#planos">Planos</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#faq">FAQ</a></li>
-          </ul>
+    <footer class="site-footer">
+      <div class="shell footer-top">
+        <a
+          class="wordmark footer-wordmark logo-wordmark"
+          href="#"
+          aria-label="Raí Salazar, voltar ao início"
+          ><img
+            class="brand-logo logo-on-dark"
+            src="assets/clear-logo.webp"
+            alt="Monograma da marca Raí Salazar"
+          /><img
+            class="brand-logo logo-on-light"
+            src="assets/dark-logo.webp"
+            alt="Monograma da marca Raí Salazar"
+          /><span class="wordmark-copy"
+            ><strong>RAÍ SALAZAR</strong
+            ><small>SOFTWARE · DADOS · AUTOMAÇÃO</small></span
+          ></a
+        >
+        <nav class="footer-socials" aria-label="Redes sociais">
+          <a href="#" data-social-link="instagram" aria-disabled="true"
+            >Instagram</a
+          ><a href="#" data-social-link="github" aria-disabled="true">GitHub</a
+          ><a href="#" data-social-link="linkedin" aria-disabled="true"
+            >LinkedIn</a
+          ><a href="#" data-social-link="youtube" aria-disabled="true"
+            >YouTube</a
+          >
         </nav>
-        <div>
-          <h3>Redes</h3>
-          <ul>
-            <li>
-              <a
-                href="https://instagram.com/euraisalazar"
-                target="_blank"
-                rel="noopener"
-                >Instagram</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://github.com/raisalazardev"
-                target="_blank"
-                rel="noopener"
-                >GitHub</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://linkedin.com/in/raisalazar"
-                target="_blank"
-                rel="noopener"
-                >LinkedIn</a
-              >
-            </li>
-          </ul>
-        </div>
+        <a class="back-top" href="#"
+          >VOLTAR AO TOPO <span aria-hidden="true">↑</span></a
+        >
       </div>
-      <p class="copy">
+      <div class="shell footer-bottom">
         <span
-          >© <time id="ano">2026</time> Raí Salazar · Todos os direitos
-          reservados.</span
+          >© <span id="current-year">2026</span> RAÍ SALAZAR · DESENVOLVIMENTO
+          INDEPENDENTE</span
+        ><span class="footer-legal"
+          ><a href="privacidade.html">Privacidade</a
+          ><span>FEITO COM INTENÇÃO. <b>●</b></span></span
         >
-        <a href="privacidade.html" target="_blank" rel="noopener"
-          >Política de privacidade</a
-        >
-                <a href="termos.html" target="_blank" rel="noopener">Termos de uso</a>
-      </p>
+      </div>
     </footer>
-
     <a
-      class="wa"
-      data-wa
-      href="https://wa.me/5599984952665"
+      class="whatsapp-float"
+      id="whatsapp-float"
+      href="#"
       target="_blank"
-      rel="noopener"
-      aria-label="Conversar no WhatsApp"
-      ><img src="./assets/whatsapp.png" alt="" width="50" height="50"
-    /></a>
-
-    <script src="./javascript/config.js"></script>
-    <script src="./javascript/main.js"></script>
+      rel="noopener noreferrer"
+      aria-label="Falar no WhatsApp"
+      title="Falar no WhatsApp"
+      hidden
+    >
+      <img src="assets/whatsapp.png" alt="" width="60" height="60" />
+    </a>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
