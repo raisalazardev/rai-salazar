@@ -661,15 +661,54 @@
               placeholder="voce@empresa.com"
               required
             />
-            <label for="project">O que você precisa?</label
-            ><select id="project" name="project" required>
-              <option value="" disabled selected>Escolha uma opção</option>
-              <option>Landing Page ou site institucional</option>
-              <option>Sistema de gestão ou plataforma</option>
-              <option>Dados, IA ou automação</option>
-              <option>Manutenção ou evolução de projeto</option>
-              <option>Ainda estou explorando possibilidades</option>
-            </select>
+            <fieldset class="choice-group">
+              <legend>O que você precisa?</legend>
+              <label class="choice">
+                <input
+                  type="radio"
+                  name="project"
+                  value="Landing Page ou site institucional"
+                  required
+                />
+                <span>Landing Page ou site institucional</span>
+              </label>
+              <label class="choice">
+                <input
+                  type="radio"
+                  name="project"
+                  value="Sistema de gestão ou plataforma"
+                  required
+                />
+                <span>Sistema de gestão ou plataforma</span>
+              </label>
+              <label class="choice">
+                <input
+                  type="radio"
+                  name="project"
+                  value="Dados, IA ou automação"
+                  required
+                />
+                <span>Dados, IA ou automação</span>
+              </label>
+              <label class="choice">
+                <input
+                  type="radio"
+                  name="project"
+                  value="Manutenção ou evolução de projeto"
+                  required
+                />
+                <span>Manutenção ou evolução de projeto</span>
+              </label>
+              <label class="choice">
+                <input
+                  type="radio"
+                  name="project"
+                  value="Ainda estou explorando possibilidades"
+                  required
+                />
+                <span>Ainda estou explorando possibilidades</span>
+              </label>
+            </fieldset>
             <label for="message"
               >Um pouco sobre o projeto
               <span class="optional">(opcional)</span></label

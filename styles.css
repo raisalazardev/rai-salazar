@@ -983,6 +983,7 @@ a {
 .contact-form select:invalid {
   color: #9c9d94;
 }
+
 .contact-form textarea {
   resize: vertical;
   min-height: 70px;
@@ -2957,15 +2958,11 @@ body {
     padding: 0 16px 14px 0;
   }
 }
-
-/* Contraste do texto do contato no tema claro. */
 :root[data-theme="light"]
   .contact-copy
   > p:not(.eyebrow):not(.contact-footnote) {
   color: #fff4e4;
 }
-
-/* Foto e identificação do Raí Salazar */
 .about-photo-card {
   width: 220px;
   margin: 0;
@@ -2974,7 +2971,6 @@ body {
   background: transparent;
   box-shadow: none;
 }
-
 .about-photo-card img {
   display: block;
   width: 100%;
@@ -2984,26 +2980,22 @@ body {
   border: 0;
   box-shadow: none;
 }
-
 .about-photo-caption {
   display: flex;
   flex-direction: column;
   gap: 5px;
   padding: 12px 0 0;
 }
-
 .about-photo-caption strong {
   color: var(--tx);
   font-size: 15px;
   font-weight: 700;
 }
-
 .about-photo-caption span {
   color: var(--mu);
   font: 8px/1.6 var(--mono);
   letter-spacing: 0.07em;
 }
-/* Botão flutuante do WhatsApp */
 .whatsapp-float {
   position: fixed;
   right: 24px;
@@ -3020,29 +3012,24 @@ body {
     transform 180ms ease,
     box-shadow 180ms ease;
 }
-
 .whatsapp-float img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
-
 .whatsapp-float:hover {
   transform: translateY(-3px);
   box-shadow: 0 9px 22px rgb(0 0 0 / 30%);
 }
-
 .whatsapp-float:focus-visible {
   outline: 3px solid #12061f;
   outline-offset: 4px;
 }
-
 /* Respeita o atributo hidden controlado pelo JavaScript */
 .whatsapp-float[hidden] {
   display: none;
 }
-
 @media (max-width: 600px) {
   .whatsapp-float {
     right: 16px;
@@ -3056,7 +3043,6 @@ body {
   cursor: not-allowed;
   transform: none;
 }
-/* Contraste do dourado no tema claro */
 :root[data-theme="light"] .hero h1 span {
   -webkit-text-stroke-color: #3b1470;
 }
@@ -3068,4 +3054,87 @@ body {
 :root[data-theme="light"] .nav-solutions summary span,
 :root[data-theme="light"] .text-link span {
   color: #3b1470;
+}
+.choice-group {
+  border: 0;
+  padding: 0;
+  margin: 15px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.choice-group legend {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 8px;
+}
+.choice {
+  margin: 0 !important;
+  cursor: pointer;
+}
+.choice input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.choice span {
+  display: inline-block;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--ln);
+  color: var(--tx);
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+.choice:hover span {
+  border-color: var(--hl);
+}
+.choice input:checked + span {
+  background: var(--hl);
+  border-color: var(--hl);
+  color: #241132;
+}
+.choice input:focus-visible + span {
+  outline: 2px solid var(--hl);
+  outline-offset: 2px;
+}
+:root[data-theme="light"] .choice span {
+  color: #170828;
+}
+:root[data-theme="light"] .choice input:checked + span {
+  background: #3b1470;
+  border-color: #3b1470;
+  color: #fff;
+}
+/* Menu mobile acompanha o tema (escuro e claro) */
+.mobile-nav {
+  background: var(--sf);
+  border-bottom: 1px solid var(--ln);
+  box-shadow: 0 16px 30px rgb(0 0 0 / 0.35);
+}
+.mobile-nav a {
+  color: var(--tx);
+  border-bottom-color: var(--ln);
+}
+.mobile-nav a:hover {
+  color: var(--hl);
+}
+:root[data-theme="light"] .mobile-nav a:hover {
+  color: #3b1470;
+}
+/* Chips do campo "O que você precisa?": pequenos ajustes de segurança */
+.choice-group {
+  min-width: 0; /* evita que o fieldset estoure a largura no celular */
+}
+.choice {
+  position: relative; /* o rádio escondido fica preso ao próprio chip */
+}
+.choice input {
+  padding: 0; /* tira o padding e a borda que o estilo dos inputs de texto aplicaria */
+  border: 0;
 }

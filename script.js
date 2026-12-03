@@ -7,9 +7,6 @@ const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/@devraisalazar",
 };
 
-/* PROJETOS — para adicionar um projeto, copie um bloco { ... } e edite.
-   site/codigo: link completo (https://...). Deixe "" para ocultar o botão.
-   imagem: caminho em assets/projetos/ (ex.: "assets/projetos/x-familia.webp"). Deixe "" para mostrar as iniciais. */
 const PROJETOS = [
   {
     nome: "X família",
@@ -170,6 +167,9 @@ contactForm?.addEventListener("submit", async (event) => {
   submitButton.textContent = "Enviando...";
 
   try {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+
     const res = await fetch(
       `https://formsubmit.co/ajax/${EMAIL_CONTATO.trim()}`,
       {
@@ -188,15 +188,26 @@ contactForm?.addEventListener("submit", async (event) => {
           _replyto: data.get("email"),
           _captcha: "false",
         }),
+        signal: controller.signal,
       },
     );
+
+    clearTimeout(timeout);
+
     const json = await res.json();
     if (!res.ok || String(json.success) !== "true")
       throw new Error("Falha no envio");
+
     contactForm.reset();
     showToast("Mensagem enviada! Retorno em breve.");
-  } catch {
-    showToast("Não foi possível enviar agora. Tente pelo WhatsApp.");
+  } catch (error) {
+    if (error.name === "AbortError") {
+      showToast(
+        "O envio demorou mais de 15 segundos. Tente novamente ou use o WhatsApp.",
+      );
+    } else {
+      showToast("Não foi possível enviar agora. Tente pelo WhatsApp.");
+    }
   } finally {
     enviando = false;
     submitButton.disabled = false;
